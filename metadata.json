@@ -1,0 +1,6 @@
+{
+  "name": "Futuristic Tic Tac Toe",
+  "description": "A futuristic Tic Tac Toe game featuring real-time two-device multiplayer over local networks and single-device local modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
